@@ -56,8 +56,7 @@ namespace vp2
                                     Content = new VerticalStackLayout
                                     {
                                         new Label().Text($"設定番号（最大{MaxSaveData}個まで保存可能）："),
-                                        new Picker().TextColor(Colors.Black)
-                                                    .Assign(out _saveNumberPicker)
+                                        new Picker().Assign(out _saveNumberPicker)
                                                     .Invoke(p => p.SelectedIndexChanged += (s,e) =>
                                                     {
                                                         LoadSavedData();
